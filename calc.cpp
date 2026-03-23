@@ -14,6 +14,8 @@ int main() {
  break;
  case 4: result = (double) a / b;
  break;
+ case 5: result = pow(a, b); 
+ break;
  }
  cout << "Результат = " << result;
 }
